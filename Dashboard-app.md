@@ -13,7 +13,7 @@
 * // TODO: Add details
 
 ## Pages:
-* [Dash-ui Library](fsdfsdf)
+* [Dash-ui Library](https://github.com/Mike-Mountain/infinitum/wiki/Dash-ui-Library)
 
 ## Deployment:
 * // Add details
