@@ -15,7 +15,7 @@
 * // TODO: Add details
 
 ## Pages:
-* <Link to page -> overview of dash-ui library>
+* [Link to page -> overview of dash-ui library]
 
 ## Deployment:
 * // Add details
