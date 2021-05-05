@@ -1,5 +1,5 @@
 ## MVP Components:
-* Button component
+* Button component. 
 ** Styled to match webstorm buttons
 ** Flat buttons and Icon buttons
 * Card component
