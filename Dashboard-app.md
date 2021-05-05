@@ -1,5 +1,3 @@
-# Dashboard App overview
-
 ## MVP Feature list: 
 * Styled to look like the Webstorm IDE
 * Basic functionality similar to Webstorm IDE
