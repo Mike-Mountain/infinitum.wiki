@@ -20,7 +20,7 @@ Based on the Angular recommended nest practices:
         |-- [+] variables
         |-- [+] mixins
         |-- [+] theme
-        |-- [+] _shame.sccss
-        |-- [+] core-styles.scss
+        |-- _shame.sccss
+        |-- core-styles.scss
 
 ```
