@@ -10,7 +10,7 @@
      * Add `run` link to open various projects in the primary content area
 
 ## Wireframes:
-* // TODO: Add details
+* [Screenshots](https://www.figma.com/file/UWUlVp6IsOmwzFb7XZcjju/Flowstate-Screens)
 
 ## Pages:
 * [Dash-ui Library](https://github.com/Mike-Mountain/infinitum/wiki/Dash-ui-Library)
