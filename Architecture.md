@@ -13,4 +13,14 @@ Based on the Angular recommended nest practices:
         |-- [+] services
         |-- core.module.ts
         |-- index.ts
+|-- assets
+    |-- scss
+        |-- [+] components
+        |-- [+] utils
+        |-- [+] variables
+        |-- [+] mixins
+        |-- [+] theme
+        |-- [+] _shame.sccss
+        |-- [+] core-styles.scss
+
 ```
