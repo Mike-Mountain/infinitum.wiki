@@ -13,4 +13,4 @@
 * Loading Indicator component
 
 ## Theme
-
+* Use Angular Material (modified)
